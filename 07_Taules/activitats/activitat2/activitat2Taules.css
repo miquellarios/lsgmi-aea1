@@ -23,13 +23,13 @@ td {
     background-color: #222222;
 }
 
-/* les imatges omplen la cel·la */
+/* les imatges omplen la cella */
 img {
     display: block;
     height: 200px;
 }
 
-/* cel·les de text */
+/* celles de text */
 .text {
     color: gray;
     font-size: 30px;

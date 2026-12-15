@@ -1,22 +1,23 @@
 /* el body te la mateixa amplada que la imatge i esta centrat */
 body {
-    width: 1000px;
+    width: 2000px;
     margin: auto;
     font-family: Arial;
     background-color: #f5f5f5;
 }
 
-/* capçalera amb imatge de fons */
+/* capcalera amb imatge de fons */
 header {
     background-image: url("imatges/imatgeHeader.webp");
-    background-size: cover;
-    height: 200px;
+    height: 400px;
     padding: 20px 30px;
+    box-sizing: border-box;
     color: white;
 }
 
 header h1 {
     margin-top: 0px;
+    font-size: 50px;
 }
 
 header p {
@@ -42,9 +43,9 @@ h2 {
 
 /* cada destinacio */
 .desti {
-    width: 290px;
-    height: 140px;
-    background-size: cover;
+    width: 580px;
+    height: 280px;
+    box-sizing: border-box;
     border-radius: 8px;
     padding: 10px;
     color: white;

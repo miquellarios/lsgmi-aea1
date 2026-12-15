@@ -23,7 +23,7 @@ caption {
     border-radius: 10px 10px 0px 0px;
 }
 
-/* totes les cel·les centrades */
+/* totes les celles centrades */
 th, td {
     border: 1px solid black;
     text-align: center;
@@ -38,7 +38,7 @@ th {
     width: 110px;
 }
 
-/* capçalera dels dies */
+/* capcalera dels dies */
 .dia, .buida {
     background-color: #bc8f8f;
 }
