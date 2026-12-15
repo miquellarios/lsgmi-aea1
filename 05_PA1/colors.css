@@ -1,0 +1,22 @@
+/* cada enllaç ocupa quasi tota la finestra */
+a {
+    display: block;
+    width: 96vw;
+    height: 98vh;
+    border: 2px solid black;
+    margin: auto;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+.vermell {
+    background-color: red;
+}
+
+.verd {
+    background-color: green;
+}
+
+.blau {
+    background-color: blue;
+}

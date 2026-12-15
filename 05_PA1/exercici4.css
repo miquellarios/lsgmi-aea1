@@ -1,0 +1,41 @@
+/* menu centrat amb separacio de 25px */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* tots els enllaços */
+a {
+    font-family: "Lucida Sans", "Lucida Grande";
+    font-size: 100px;
+    width: 450px;
+    height: 150px;
+    color: white;
+    text-decoration: none;
+    border: 3px solid black;
+    border-radius: 15px;
+    /* per centrar el text vertical i horitzontal */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* contorn blanc quan passa el ratoli */
+a:hover {
+    outline: 5px solid white;
+    outline-offset: -10px;
+}
+
+.vermell {
+    background-color: red;
+}
+
+.verd {
+    background-color: green;
+}
+
+.blau {
+    background-color: blue;
+}

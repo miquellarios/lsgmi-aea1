@@ -1,0 +1,26 @@
+/* el que tenen els dos paragrafs */
+p {
+    width: 300px;
+    font-family: fantasy;
+    font-size: 50px;
+    text-transform: uppercase;
+    text-align: center;
+    border: 2px solid black;
+    color: white;
+    /* perque l'amplada sigui 300px encara que tingui borde o padding */
+    box-sizing: border-box;
+}
+
+/* centrat a la pagina */
+.hello {
+    background-color: blue;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* a 100px del costat dret */
+.bye {
+    background-color: orange;
+    margin-left: auto;
+    margin-right: 100px;
+}

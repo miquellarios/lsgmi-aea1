@@ -1,0 +1,11 @@
+/* lletra de les llistes */
+ol {
+    font-family: Arial;
+    font-size: 35px;
+    padding-left: 100px;
+}
+
+/* nom de les etiquetes remarcat */
+mark {
+    background-color: yellow;
+}

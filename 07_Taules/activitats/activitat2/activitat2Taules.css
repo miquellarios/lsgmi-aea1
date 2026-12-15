@@ -1,0 +1,58 @@
+/* font m-1c */
+@font-face {
+    font-family: "m-1c";
+    src: url("font/mplus-1c-regular.ttf");
+}
+
+body {
+    font-family: "m-1c";
+    padding: 20px;
+}
+
+/* taula amb fons, bordes grossos i arrodonits */
+table {
+    background-color: #444444;
+    border: 15px solid #444444;
+    border-radius: 10px;
+}
+
+td {
+    width: 200px;
+    height: 200px;
+    padding: 0px;
+    background-color: #222222;
+}
+
+/* les imatges omplen la cel·la */
+img {
+    display: block;
+    height: 200px;
+}
+
+/* cel·les de text */
+.text {
+    color: gray;
+    font-size: 30px;
+    text-align: center;
+    font-family: "Times New Roman";
+}
+
+.gran {
+    color: white;
+    font-size: 40px;
+}
+
+.blanc {
+    color: white;
+}
+
+.petit {
+    font-size: 15px;
+    text-align: left;
+    padding: 0px 20px;
+}
+
+.petit b {
+    color: white;
+    font-size: 18px;
+}

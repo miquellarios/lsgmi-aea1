@@ -1,0 +1,20 @@
+/* lletra de les llistes */
+ul {
+    font-family: Arial;
+    font-size: 35px;
+}
+
+/* icona quadrat */
+.quadrat {
+    list-style-type: square;
+}
+
+/* icona html5 */
+.html5 {
+    list-style-image: url("imatges/html5Icon.png");
+}
+
+/* nom de les etiquetes remarcat en groc */
+mark {
+    background-color: yellow;
+}

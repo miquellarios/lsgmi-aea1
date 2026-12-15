@@ -1,0 +1,49 @@
+/* lletra verdana */
+body {
+    font-family: verdana;
+    padding: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 500px;
+    font-size: 13px;
+    box-shadow: 0px 0px 5px #cccccc;
+}
+
+/* capçalera verda */
+th {
+    background-color: #009879;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    text-align: center;
+    padding: 10px;
+    border-bottom: 1px solid #dddddd;
+}
+
+/* imatges rodones */
+img {
+    width: 60px;
+    border-radius: 50%;
+}
+
+/* files parells grises */
+tbody tr:nth-child(even) {
+    background-color: #f3f3f3;
+}
+
+/* quan passa el ratoli fons verd */
+tbody tr:hover {
+    background-color: #b2f5b2;
+}
+
+/* peu de taula blau */
+tfoot td {
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    text-align: right;
+}

@@ -1,0 +1,60 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+/* taula amb els bordes arrodonits */
+table {
+    border-collapse: separate;
+    border-spacing: 0px;
+    border: 2px solid black;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 700px;
+}
+
+/* titol negre */
+caption {
+    background-color: black;
+    color: white;
+    font-size: 30px;
+    letter-spacing: 10px;
+    padding: 5px;
+    border-radius: 10px 10px 0px 0px;
+}
+
+/* totes les cel·les centrades */
+th, td {
+    border: 1px solid black;
+    text-align: center;
+    vertical-align: middle;
+    height: 30px;
+    font-size: 14px;
+}
+
+th {
+    background-color: lightgray;
+    font-weight: normal;
+    width: 110px;
+}
+
+/* capçalera dels dies */
+.dia, .buida {
+    background-color: #bc8f8f;
+}
+
+/* un color per cada modul */
+.tutoria { background-color: #6495ed; }
+.ipo { background-color: #daa520; }
+.si { background-color: blue; color: white; }
+.dasp { background-color: hotpink; }
+.pro { background-color: orange; }
+.dwes { background-color: yellowgreen; }
+.ang { background-color: green; color: white; }
+.dews { background-color: lawngreen; }
+.pati { background-color: gray; }
+.diw { background-color: #d03030; color: white; }
+.bd { background-color: yellow; }
+.lmsgi { background-color: #a06000; color: white; }
+.ed { background-color: darksalmon; }
+.sasp { background-color: moccasin; }
