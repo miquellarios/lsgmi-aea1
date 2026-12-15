@@ -9,4 +9,3 @@ activitats de llenguatges de marques (lmsgi) de 1r de dam
 - `04_Enllacos/activitats/activitat2` - multivers spider-man
 - `04_Enllacos/activitats/activitat2/versio2` - spider-man amb una pagina per cada peli
 
-autor: miquel larios
