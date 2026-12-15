@@ -17,6 +17,14 @@ h1 {
     font-family: "Courier New";
     border-bottom: 2px solid gold;
     margin-top: 0px;
+    margin-bottom: 5px;
+}
+
+.autor {
+    color: lightgray;
+    font-family: Arial;
+    font-size: 13px;
+    margin-top: 0px;
 }
 
 h2 {
@@ -26,21 +34,53 @@ h2 {
     margin-bottom: 5px;
 }
 
-li {
-  color: white;
-  font-family: Arial;
-  font-size: 13px;
+ul {
+    list-style-type: none;
+    padding-left: 15px;
 }
 
-/* enllaços en blanc */
-a {
+li {
+    color: white;
+    font-family: Arial;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+/* descripcio de l'activitat */
+li span {
+    color: #aabbdd;
+    font-size: 12px;
+    display: inline-block;
+    width: 250px;
+}
+
+/* enllaç per veure l'activitat */
+.veure {
     color: white;
     text-decoration: none;
-    display: block;
+    display: inline-block;
+    width: 170px;
+    padding: 2px 5px;
 }
 
 /* quan passa el ratoli canvia el color */
-a:hover {
+.veure:hover {
     color: blue;
     background-color: white;
+}
+
+/* enllaç al codi a github */
+.codi {
+    color: gold;
+    font-size: 11px;
+    border: 1px solid gold;
+    border-radius: 3px;
+    padding: 1px 6px;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+.codi:hover {
+    background-color: gold;
+    color: #003399;
 }
